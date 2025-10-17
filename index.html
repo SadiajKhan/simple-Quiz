@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="shortcut icon" href="https://t4.ftcdn.net/jpg/03/32/68/71/360_F_332687153_gmsohq86koOEWFYlYSI3N6xzb1zIcG88.jpg" type="image/x-icon">
+  </head>
+  <body>
+    <div style="text-align: center;">
+    <h1>Quiz Application</h1>
+<br><br>
+    <p id="time" style="border: 2px solid black; width: 70px; padding: 10px; margin: auto;">2:00</p>
+    <h4 id="ques"></h4>
+
+    <input value="1" onclick="trigger()" name="options" type="radio">
+    <label id="opt1"></label>
+    <br><br>
+    <input value="2" onclick="trigger()" name="options" type="radio">
+    <label id="opt2"></label>
+<br><br>
+    <input value="3" onclick="trigger()" name="options" type="radio">
+    <label id="opt3"></label>
+<br><br>
+    <button id="btn" style="padding: 10px;" disabled onclick="nextQuestion()">Next</button>
+ </div>   
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
+</html>
